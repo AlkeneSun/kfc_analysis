@@ -1,4 +1,4 @@
-# KFC Store Data Synchronization Asset (KFC 门店自动数据提取引擎)
+# KFC Store Data Sync
 
 A high-performance LBS synchronization tool specialized in mapping the backend logic of the KFC (98kaquan) architecture. It fully automates the dynamic alignment of administrative regions, evades strict HTTP firewalls via footprint stabilization, and translates BD-09 geo-matrices into precise Amap (GCJ-02) outputs natively. 
 
